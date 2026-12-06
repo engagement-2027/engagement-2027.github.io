@@ -82,7 +82,7 @@ footer{margin:28px 0 0;color:#786b53;font-size:10px}footer span{color:var(--gold
 #muteMusicButton[hidden]{display:none}
 
 /* couple monogram (gold) replacing the names text */
-.letter-monogram{height:84px;width:auto;display:block;filter:brightness(.62) saturate(1.2)}
+.letter-monogram{height:84px;width:auto;display:block;filter:brightness(0.8) saturate(1.15)}
 .letter-heart{font-size:19px}
 .names-logo{display:flex;justify-content:center;margin:6px 0 4px}
 .names-logo img{height:clamp(196px,50vw,272px);width:auto;display:block;filter:drop-shadow(0 0 18px rgba(216,181,109,.3))}
