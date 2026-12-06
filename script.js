@@ -78,7 +78,7 @@ setInterval(updateCountdown, 1000);
 // مشاركة رابط الدعوة
 document.getElementById("shareButton").addEventListener("click", async () => {
   const shareData = {
-    title: "دعوة خطوبة عبدالرحمن وإيمان",
+    title: "دعوة خطوبة",
     text: "يشرفنا حضوركم ومشاركتنا فرحتنا يوم 7 يناير 2027، من 7 مساءً إلى 11 مساءً ♡",
     url: window.location.href
   };
