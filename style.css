@@ -88,5 +88,5 @@ footer{margin:28px 0 0;color:#786b53;font-size:10px}footer span{color:var(--gold
 .names-logo img{height:clamp(196px,50vw,272px);width:auto;display:block;filter:drop-shadow(0 0 18px rgba(216,181,109,.3))}
 
 /* photo of the two kids in a frame of red roses and greenery */
-.kids{position:relative;margin:0 -22px 22px;width:calc(100% + 44px);aspect-ratio:724/1000;padding:0;display:flex;align-items:center;justify-content:center;overflow:hidden;background:url("kids-frame.webp?v=3") center/100% 100% no-repeat}
-.kids .photo{width:89.8%;height:auto;display:block;filter:drop-shadow(0 10px 22px rgba(0,0,0,.45))}
+.kids{position:relative;margin:0 -22px 22px;width:calc(100% + 44px);aspect-ratio:724/966;padding:0;display:flex;align-items:center;justify-content:center;overflow:hidden;background:url("kids-frame.webp?v=4") center/100% 100% no-repeat}
+.kids .photo{width:85%;height:auto;display:block;filter:drop-shadow(0 10px 22px rgba(0,0,0,.45))}
